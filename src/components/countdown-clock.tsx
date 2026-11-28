@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const SEMESTER_END = new Date("2026-12-19T23:59:00-04:00");
+const SEMESTER_END = new Date("2026-12-10T23:59:00-04:00");
 
 type TimeLeft = {
   days: number;

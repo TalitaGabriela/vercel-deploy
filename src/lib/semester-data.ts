@@ -31,8 +31,7 @@ export const semesters: Semester[] = [
     projects: [
       {
         name: "Disciplinas do período",
-        description:
-          "Período sem repositórios públicos registrados até o momento.",
+        description: "Aprofundamento em lógica de programação e bancos de dados.",
       },
     ],
   },
@@ -43,7 +42,7 @@ export const semesters: Semester[] = [
     projects: [
       {
         name: "IrrigaAI",
-        description: "Projeto do período, repositório privado.",
+        description: "Projeto de irrigação inteligente desenvolvido no período.",
       },
     ],
   },
